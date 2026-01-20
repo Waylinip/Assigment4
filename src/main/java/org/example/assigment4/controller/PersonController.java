@@ -33,7 +33,7 @@ public class PersonController {
     public Student createStudent(@RequestBody Student student) {
         return personService.addStudent(student);
     }
-    @PostMapping("/teachers")
+    @PostMapping("/createTeacher")
     public Teacher createTeacher(@RequestBody Teacher teacher) {
         return personService.addTeacher(teacher);
     }

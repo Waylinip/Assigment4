@@ -7,9 +7,8 @@ import lombok.NoArgsConstructor;
 
 import java.util.List;
 
-@EqualsAndHashCode(callSuper = true)
-@NoArgsConstructor
 @Data
+@EqualsAndHashCode(callSuper = true)
 public class Teacher extends Person {
     private List<String> subjects;
 
